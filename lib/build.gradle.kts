@@ -13,7 +13,7 @@ plugins {
     `java-library`
 
     signing
-    id("org.cyclonedx.bom") version "3.2.4"
+    id("org.cyclonedx.bom") version "3.4.1"
     id("com.vanniktech.maven.publish") version "0.36.0"
 }
 
