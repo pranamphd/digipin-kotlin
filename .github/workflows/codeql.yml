@@ -95,6 +95,6 @@ jobs:
         -Dorg.gradle.warning.mode=none
 
     - name: Perform CodeQL Analysis
-      uses: github/codeql-action/analyze@cdefb33c0f6224e58673d9004f47f7cb3e328b89 # 4.31.10
+      uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # 4.39.7
       with:
         category: "/language:${{matrix.language}}"
